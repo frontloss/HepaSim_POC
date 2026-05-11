@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+curl_cffi
+scikit-learn
+matplotlib
+streamlit
+econml
+langchain_groq
+langchain_core
